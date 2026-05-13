@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | Smash Burger</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="admin-page">
+  <header class="site-header admin-header">
+    <nav class="topbar" aria-label="Navigazione principale">
+      <a class="brand" href="index.html" aria-label="Smash Burger pagina iniziale">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="img">
+            <path fill="#f7c76c" d="M12 26c2-9 11-15 21-14 10 1 17 6 19 14H12Z"/>
+            <path fill="#4a2014" d="M10 31c7-5 36-5 44 0 1 6-6 11-22 11S9 37 10 31Z"/>
+            <path fill="#f4c615" d="M13 35h38l-9 9-7-5-7 6-6-6-9 5Z"/>
+            <path fill="#c17934" d="M14 43h36c-2 8-10 12-18 12s-16-4-18-12Z"/>
+            <path fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round" d="M14 26h36M13 42h38"/>
+            <path fill="#171717" d="M24 20h4v4h-4zM35 19h4v4h-4zM45 23h4v4h-4z"/>
+          </svg>
+        </span>
+        <span>Smash Burger</span>
+      </a>
+
+      <div class="nav-list">
+        <a href="index.html">Home</a>
+        <a href="index.html#menu">Nostro menu</a>
+        <a href="order.html">Ordina</a>
+        <a class="active" href="admin.html">Admin</a>
+      </div>
+    </nav>
+  </header>
+
+  <main data-admin-page>
+    <section class="page-hero admin-hero">
+      <div class="admin-shell">
+        <div class="admin-copy reveal">
+          <div class="eyebrow"><span class="dot"></span> area admin</div>
+          <h1>Comande live.</h1>
+          <p class="lede">Inserisci il codice admin per vedere tutte le comande salvate da questo browser.</p>
+        </div>
+
+        <div class="admin-login reveal" data-admin-login>
+          <div class="section-title">
+            <small>Accesso</small>
+            <h2>Codice admin</h2>
+          </div>
+          <form class="admin-code-form" data-admin-form>
+            <label for="admin-code">Codice</label>
+            <input id="admin-code" data-admin-code type="password" inputmode="numeric" placeholder="1234">
+            <p class="admin-error" data-admin-error></p>
+            <button class="btn btn-primary" type="submit">Entra</button>
+          </form>
+        </div>
+
+        <div class="admin-panel hidden reveal" data-admin-panel>
+          <div class="admin-panel-head">
+            <div>
+              <span>Comande totali</span>
+              <strong data-admin-count>0</strong>
+            </div>
+            <button class="btn btn-ghost" type="button" data-admin-clear>Svuota lista</button>
+          </div>
+
+          <p class="admin-empty hidden" data-admin-empty>Nessuna comanda salvata ancora.</p>
+          <div class="admin-orders" data-admin-orders></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Smash Burger | fresco, caldo, smashato</footer>
+</body>
+</html>
